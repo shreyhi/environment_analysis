@@ -1,5 +1,3 @@
-city,mean,median,std,min,max,q25,q75,iqr,cv,skewness,kurtosis
-Chennai,86.63,75.0,39.52,28,399,60.0,103.0,43.0,45.62,1.77,4.53
-Delhi,217.14,209.0,104.01,41,497,127.0,296.0,169.0,47.9,0.3,-0.89
-Gurugram,198.65,187.0,102.01,25,494,112.0,279.0,167.0,51.35,0.38,-0.7
-Mumbai,108.16,91.0,56.2,23,500,64.0,148.0,84.0,51.96,0.89,0.58
+version https://git-lfs.github.com/spec/v1
+oid sha256:8d89b8463eec680d2f54f1acc74dd23ecc413710f16e3c3d27890fa6afb1752e
+size 330
